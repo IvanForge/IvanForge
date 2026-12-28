@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="IvanForge.jpg?v=developer" alt="Ivan Ahmed · @IvanForge" width="100%">
+  <img src="developer-cover.jpg" alt="Ivan Ahmed · @IvanForge" width="100%">
 </p>
 
 I’m **Ivan Ahmed**, a full-stack developer and undergraduate at **Northeast University Bangladesh** in Sylhet. I build tools for studying in Bangla, splitting bills with friends, and exploring Bangladesh through browser games.
