@@ -1,12 +1,17 @@
 <p align="center">
-  <img src="profile-banner.png" alt="Ivan Ahmed · @igivan09" width="100%">
+  <img src="IvanForge.jpg" alt="Ivan Ahmed · @IvanForge" width="100%">
 </p>
 
-# I’m Ivan Ahmed
+I’m **Ivan Ahmed**, a full-stack developer and undergraduate at **Northeast University Bangladesh** in Sylhet. I build tools for studying in Bangla, splitting bills with friends, and exploring Bangladesh through browser games.
 
-I build AI study tools, full-stack web apps, and browser games. I’m an undergraduate at **Northeast University Bangladesh**, based in **Sylhet, Bangladesh**.
+[**Personal portfolio ↗**](https://ahmed-ivan-portfolio-website26.netlify.app/) · [**Public repositories ↗**](https://github.com/IvanForge?tab=repositories)
 
-[**Personal portfolio ↗**](https://ahmed-ivan-portfolio-website26.netlify.app/) · [**Public repositories ↗**](https://github.com/igivan09?tab=repositories)
+## Course certificates
+
+| Course | Issuer | Coursera credential |
+| :-- | :-- | :-- |
+| ChatGPT & Zapier: Agentic AI for Everyone | Vanderbilt University | [Verify · Dec 2026](https://coursera.org/verify/DOCHFDLBBIOC) |
+| AI-Powered App Building with No-Code & Full Stack | Packt | [Verify · Oct 2026](https://coursera.org/verify/NQWASB49STTE) |
 
 ## Featured projects
 
