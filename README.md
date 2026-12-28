@@ -12,15 +12,21 @@ I build AI study tools, full-stack web apps, and browser games. I’m an undergr
 
 ### Study AI · স্টাডি এআই
 
+![Study AI’s Bangla feature panel for PDF analysis, chat, sheets, and focus time](study-ai.webp)
+
 A Bangla-first study workspace for asking questions in Bangla, turning PDFs into study notes, and preparing for exams with quizzes.
 
 ### EvenUp
+
+![EvenUp’s welcome screen with expense splitting options and an empty sign-in form](evenup.webp)
 
 A group expense tracker that records shared costs, calculates balances, and simplifies who pays whom at settlement. Built with React, TypeScript, and Supabase.
 
 [**Open EvenUp ↗**](https://evenup-sigma.vercel.app/)
 
 ### Thappor Express · থাপ্পড় এক্সপ্রেস
+
+![Thappor Express route selection with Sylhet’s riverside landscape](thappor.webp)
 
 A browser game where you drive a CNG auto-rickshaw, pick up passengers, and explore a Bangladesh-inspired world. Built with TypeScript and Vite.
 
