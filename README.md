@@ -28,7 +28,7 @@ A browser game where you drive a CNG auto-rickshaw, pick up passengers, and expl
 
 ## App lab
 
-<img src="app-lab.jpg" alt="Original cover artwork for FocusFlow, Promptz, Mindbloom, and Dropcounts" width="100%">
+<img src="app-lab.webp" alt="Original cover artwork for FocusFlow, Promptz, Mindbloom, and Dropcounts" width="100%">
 
 - **FocusFlow** gives you a board for your top three daily priorities.
 - **Promptz** organizes reusable AI prompts in a browsable library.
